@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Länkar in de stilregler som Bulma har, samt min egna css-fil.  -->
+    <!--  <link rel="stylesheet" href="node_modules/bulma/css/bulma.min.css">  -->
+    <link rel="stylesheet" href="css/mystyles.css">
+    <!-- Font-awesomes cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Hemsida</title>
+</head>
+<body>
+    <!-- Container-elementet används som wrapper på sidan -->
+    <div class="container">
+        <!-- Navigationsmenyn som är sidans header -->
+        <nav class="navbar" role="navigation" aria-label="main navigation">
+            <div class="navbar-brand">
+                <a class="navbar-item ml-2" href="index.html">
+                    <img src="images/logga.webp" width="112" height="28" alt="logga">
+                </a>
+            
+                <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbarBasicExample">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                </a>
+            </div>
+
+            <div id="navbarBasicExample" class="navbar-menu">
+                <div class="navbar-start">
+                    <a class="navbar-item" href="index.html">
+                        Hem
+                    </a>
+
+                    <a class="navbar-item" href="produkter.html">
+                        Produkter
+                    </a>
+                
+                    <div class="navbar-item has-dropdown is-hoverable">
+                        <a class="navbar-link">
+                        Mer
+                        </a>
+                
+                        <div class="navbar-dropdown">
+                            <a class="navbar-item" href="information.html">
+                                Information
+                            </a>
+                            <a class="navbar-item" href="kontakt.html">
+                                Kontakt
+                            </a>
+                            <a class="navbar-item" href="jobb.html">
+                                Jobb
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="navbar-end">
+                    <div class="navbar-item">
+                        <div class="field has-addons">
+                            <div class="control">
+                              <input class="input" type="text" placeholder="Sök...">
+                            </div>
+                            <div class="control">
+                              <a class="button is-outlined">
+                                <span class="icon">
+                                    <i class="fas fa-magnifying-glass"></i>
+                                </span>
+                              </a>
+                            </div>
+                          </div>
+                    </div>
+                    <div class="navbar-item">
+                        <div class="buttons mr-2">
+                            <a class="button is-outlined">
+                                <span class="icon">
+                                    <i class="fas fa-cart-shopping"></i>
+                                </span>
+                                <span>Kundvagn</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        
+        <!-- Hero-sektionen -->
+        <section class="hero is-medium is-link herobild-index">
+            <div class="hero-body has-text-centered">
+                <h1 class="title has-text-dark">
+                Medium hero
+                </h1>
+                <h2 class="subtitle has-text-dark">
+                Medium subtitle
+                </h2>
+            </div>
+        </section>
+
+        <!-- Första sektionen, med lite info, en knapp som går till produktsidan och tre cards med bilder på produkter -->
+        <section class="section">
+            <h1 class="title">Titel om stenar</h1>
+            <h2 class="subtitle">
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Itaque a excepturi quisquam minima aliquam odit officia fugiat! Cum explicabo, ab dolor ducimus facilis accusantium earum? Porro necessitatibus ipsum nam numquam!
+            </h2>
+
+            <!-- Knappen som länkar till produktsidan -->
+            <a class="button is-medium is-light is-info" href="produkter.html">
+                <span>Våra produkter</span>
+                <span class="icon">
+                    <i class="fas fa-arrow-right"></i>
+                </span>
+            </a>
+
+            <!-- Cards med bilder på olika produkter -->
+            <div class="columns mt-4 is-variable is-1-mobile is-1-tablet is-3-desktop is-8-widescreen is-2-fullhd">
+                <div class="column">
+                    <div class="card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="images/sten1.webp" alt="bild på en sten">
+                            </figure>
+                        </div>
+                        <div class="card-content">
+                            <div class="content">
+                                <p class="title is-4">Sten</p>
+                                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Omnis, iste?</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="column">
+                    <div class="card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="images/sten2.webp" alt="bild på en sten">
+                            </figure>
+                        </div>
+                        <div class="card-content">
+                            <div class="content">
+                                <p class="title is-4">Sten</p>
+                                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Omnis, iste?</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="column">
+                    <div class="card">
+                        <div class="card-image">
+                            <figure class="image is-4by3">
+                                <img src="images/sten3.webp" alt="bild på en sten">
+                            </figure>
+                        </div>
+                        <div class="card-content">
+                            <div class="content">
+                                <p class="title is-4">Sten</p>
+                                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Omnis, iste?</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- En lite mindre hero-sektion med ikoner och info -->
+        <section class="hero is-info index-infohero">
+            <div class="hero-body has-text-centered">
+                <div class="columns">
+                    <div class="column">
+                        <span class="icon is-large has-text-dark">
+                            <i class="fas fa-2x fa-truck-fast"></i>
+                        </span>
+                        <h3 class="title is-4 has-text-dark">Fri frakt</h3>
+                    </div>
+                    <div class="column">
+                        <span class="icon is-large has-text-dark">
+                            <i class="fas fa-2x fa-stopwatch"></i>
+                        </span>
+                        <h3 class="title is-4 has-text-dark">Snabb leverans</h3>
+                    </div>
+                    <div class="column">
+                        <span class="icon is-large has-text-dark">
+                            <i class="fas fa-2x fa-award"></i>
+                        </span>
+                        <h3 class="title is-4 has-text-dark">Livstids garanti</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nästa sektion med lite text, och en knapp som länkar till information-sidan, samt en bild -->
+        <section class="section">
+            <h1 class="title">Information</h1>
+            <h2 class="subtitle">
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Itaque a excepturi quisquam minima aliquam odit officia
+                fugiat! Cum explicabo, ab dolor ducimus facilis accusantium earum? Porro necessitatibus ipsum nam numquam!
+            </h2>
+
+            <div class="columns">
+                <div class="column">
+                    <h3 class="title is-4">Title 3</h3>
+                    <h5 class="subtitle is-5">Subtitle 5 Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ab
+                        pariatur earum repudiandae minima quas, ipsam est consectetur optio praesentium at culpa esse
+                        hic nemo, ratione temporibus nulla eius ipsa iusto.</h5>
+
+                        <!-- Knapp till information-sidan -->
+                        <a class="button is-medium mb-5 is-light is-info" href="information.html">
+                            <span>Mer information</span>
+                            <span class="icon">
+                                <i class="fas fa-arrow-right"></i>
+                            </span>
+                        </a>
+                        <div class="columns">
+                            <div class="column">
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere optio doloremque laboriosam quod
+                                    nihil cupiditate neque magnam dicta non tenetur est quam voluptate, atque consequuntur magni,
+                                    voluptates tempore officia consequatur culpa aspernatur corporis inventore nesciunt. Similique
+                                    quis ipsum modi illo?</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere optio doloremque laboriosam quod
+                                    nihil cupiditate neque magnam dicta non tenetur est quam voluptate, atque consequuntur magni,
+                                    voluptates tempore officia consequatur culpa aspernatur corporis inventore nesciunt. Similique
+                                    quis ipsum modi illo?</p>
+                            </div>
+                            <div class="column">
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum nisi exercitationem facere
+                                    repellat deserunt voluptatum aspernatur error officiis. Voluptatibus, perferendis autem esse
+                                    cumque est explicabo ipsam, saepe quasi nemo molestiae odio molestias numquam illum veritatis
+                                    sequi a cupiditate obcaecati soluta veniam eligendi dolores modi ab corporis inventore!
+                                    Obcaecati quo placeat alias dignissimos nam asperiores quas tenetur perspiciatis. Facilis fugit
+                                    mollitia perspiciatis beatae nostrum explicabo illo nemo esse ipsa blanditiis dicta, iure
+                                    deleniti, excepturi labore? Nemo repellendus nisi molestias recusandae assumenda dolorem, sequi
+                                    omnis a. Quidem reiciendis fugit modi in praesentium.</p>
+                            </div>
+                        </div>
+                </div>
+                <!-- Bilden syns bara på desktop-storlekar och uppåt -->
+                <div class="column is-one-third is-hidden-touch">
+                    <figure class="image is-fullwidth">
+                        <img src="images/information1desktop.webp" alt="bild på stenar">
+                    </figure>
+                </div>
+            </div>
+            <!-- Samma bild fast i "liggande" format syns bara på mobiler/tablets -->
+            <div class="columns is-hidden-desktop">
+                <div class="column is-fullwidth">
+                    <figure class="image is-fullwidth">
+                        <img src="images/information1mobile.webp" alt="bild på stenar">
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sektion för formulär för nyhetsbrev -->
+        <section class="hero is-medium is-link index-hero-subscription">
+            <div class="hero-body has-text-centered">
+                <h2 class="title has-text-dark">
+                Medium hero
+                </h2>
+                <h3 class="subtitle has-text-dark">
+                Medium subtitle
+                </h3>
+
+                <div class="field has-addons has-addons-centered">
+                    <div class="control has-icons-left">
+                        <input class="input is-expanded" type="email" placeholder="Email">
+                        <span class="icon is-left">
+                            <i class="fas fa-envelope"></i>
+                        </span>
+                    </div>
+                    <div class="control">
+                        <a class="button is-outlined">
+                        Prenumerera
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sidans footer -->
+        <footer class="footer">
+            <div class="columns">
+                <div class="column">
+                    <h5 class="title is-5">Title 5</h5>
+                    <ul>
+                      <li><a href="">Lorem, ipsum dolor.</a></li>
+                      <li><a href="">Modi, nihil nobis.</a></li>
+                      <li><a href="">Aliquid, natus voluptas.</a></li>
+                      <li><a href="">Odit, eos dolores.</a></li>
+                      <li><a href="">Odio, delectus dicta.</a></li>
+                    </ul>
+                </div>
+                <div class="column">
+                    <h5 class="title is-5">Title 5</h5>
+                    <ul>
+                      <li>Lorem, ipsum.</li>
+                      <li>Iste, quod?</li>
+                      <li>Cum, inventore?</li>
+                      <li>Enim, eum.</li>
+                      <li>Repellendus, enim!</li>
+                      <li>Illo, accusantium?</li>
+                      <li>Temporibus, vero?</li>
+                    </ul>
+                </div>
+                <div class="column">
+                    <h5 class="title is-5">Title 5</h5>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rerum quas iste velit, in ea veniam sint. Alias neque consectetur corrupti quo itaque. Sed maiores unde dolor sit, vero error delectus.</p>
+                </div>
+                <div class="column">
+                    <h5 class="title is-5">Title 5</h5>
+                    <span class="icon">
+                        <i class="fas fa-brands fa-facebook"></i>
+                    </span>
+                    <span class="icon">
+                        <i class="fas fa-brands fa-instagram"></i>
+                    </span>
+                    <span class="icon">
+                        <i class="fas fa-brands fa-twitter"></i>
+                    </span>
+                    <span class="icon">
+                        <i class="fas fa-brands fa-tiktok"></i>
+                    </span>
+                    <span class="icon">
+                        <i class="fas fa-brands fa-youtube"></i>
+                    </span>
+                </div>
+            </div>
+            <div class="content mt-5 has-text-centered">
+                <p>
+                <strong>Bulma</strong> by <a href="https://jgthms.com">Jeremy Thomas</a>. The source code is licensed
+                <a href="http://opensource.org/licenses/mit-license.php">MIT</a>. The website content
+                is licensed <a href="http://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY NC SA 4.0</a>.
+                </p>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

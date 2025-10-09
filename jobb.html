@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--  <link rel="stylesheet" href="node_modules/bulma/css/bulma.min.css"> -->
+    <link rel="stylesheet" href="css/mystyles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Jobb</title>
+</head>
+
+<body>
+    <div class="container">
+        <nav class="navbar" role="navigation" aria-label="main navigation">
+            <div class="navbar-brand">
+                <a class="navbar-item ml-2" href="index.html">
+                    <img src="images/logga.webp" width="112" height="28" alt="logga">
+                </a>
+
+                <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false"
+                    data-target="navbarBasicExample">
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                </a>
+            </div>
+
+            <div id="navbarBasicExample" class="navbar-menu">
+                <div class="navbar-start">
+                    <a class="navbar-item" href="index.html">
+                        Hem
+                    </a>
+
+                    <a class="navbar-item" href="produkter.html">
+                        Produkter
+                    </a>
+
+                    <div class="navbar-item has-dropdown is-hoverable">
+                        <a class="navbar-link">
+                            Mer
+                        </a>
+
+                        <div class="navbar-dropdown">
+                            <a class="navbar-item" href="information.html">
+                                Information
+                            </a>
+                            <a class="navbar-item" href="kontakt.html">
+                                Kontakt
+                            </a>
+                            <a class="navbar-item" href="jobb.html">
+                                Jobb
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="navbar-end">
+                    <div class="navbar-item">
+                        <div class="field has-addons">
+                            <div class="control">
+                                <input class="input" type="text" placeholder="Sök...">
+                            </div>
+                            <div class="control">
+                                <a class="button is-outlined ">
+                                    <span class="icon">
+                                        <i class="fas fa-magnifying-glass"></i>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="navbar-item">
+                        <div class="buttons mr-2">
+                            <a class="button is-outlined">
+                                <span class="icon">
+                                    <i class="fas fa-cart-shopping"></i>
+                                </span>
+                                <span>Kundvagn</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <section class="hero is-medium is-link herobild-jobb">
+            <div class="hero-body has-text-centered">
+                <h1 class="title has-text-dark">
+                    Medium hero
+                </h1>
+                <h2 class="subtitle has-text-dark">
+                    Medium subtitle
+                </h2>
+            </div>
+        </section>
+
+        <!-- Sektion med kolumner -->
+        <section class="section">
+            <h1 class="title">Jobb och karriärer</h1>
+            <h2 class="subtitle">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Odio quis ullam
+                exercitationem, officia asperiores illo praesentium doloribus tempore nobis modi.</h2>
+
+            <div class="columns">
+                <div class="column">
+                    <h3 class="title is-4">Title 3</h3>
+                    <h5 class="subtitle is-5">Subtitle 5 Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ab
+                        pariatur earum repudiandae minima quas, ipsam est consectetur optio praesentium at culpa esse
+                        hic nemo, ratione temporibus nulla eius ipsa iusto.</h5>
+                        <!-- Ett av Bulmas "message"-element -->
+                        <article class="message is-dark">
+                            <div class="message-body">
+                                <strong>Lorem ipsum dolor sit amet,</strong> consectetur adipisicing elit. Neque autem eveniet impedit architecto quidem eos odio dicta alias sit molestias officiis id veritatis, aspernatur accusamus libero laboriosam praesentium dolorum. Dolorem alias explicabo molestiae aliquam eius obcaecati sed labore, laudantium neque ut voluptatem asperiores placeat, quibusdam esse porro pariatur sunt, quia at facere. Blanditiis, nostrum! Quam, eius alias eveniet minus soluta eos, quisquam odio architecto, pariatur veritatis aspernatur id amet nam.
+                            </div>
+                        </article>
+                        <div class="columns">
+                            <div class="column">
+                                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eius recusandae ut blanditiis eaque commodi distinctio dolore odio, ab maiores esse, consequuntur tempora quaerat reprehenderit perferendis praesentium alias beatae a ullam saepe quae nostrum deleniti possimus. Iste eos tenetur molestiae consequuntur!</p>
+                                
+                            </div>
+                            <div class="column">
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam ipsa nostrum rem maxime animi velit, ratione voluptate cum vero ad porro? Sunt voluptas repellendus doloribus delectus porro rem debitis non consectetur. Veniam sequi minima totam voluptatum voluptates maxime, adipisci cumque.</p>
+                            </div>
+                        </div>
+                </div>
+            </div>
+
+            <!-- Bild som separerar sektionen med text från tiles nedan -->
+            <figure class="image is-fullwidth mt-5">
+                <img src="images/jobb2.webp" alt="bild på stenar">
+            </figure>
+
+            <!-- Bulmas tile-element med text, bilder och en filuppladdningsfunktion -->
+            <div class="tile is-ancestor mt-5">
+                <div class="tile is-parent">
+                    <article class="tile is-child box">
+                        <h2 class="title">Position</h2>
+                        <h3 class="subtitle">Lorem ipsum dolor sit amet.</h3>
+                        <figure class="image is-fullwidth">
+                            <img src="images/jobb1a.webp" alt="bild på stenar">
+                        </figure>
+                        <div class="content mt-3">
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dicta labore ea eum aspernatur voluptatum quos tempore? Ex quidem corporis et.</p>
+                        </div>
+                        <!-- Input för filuppladdning -->
+                        <div class="file is-normal is-boxed has-text-centered is-centered is-fullwidth">
+                            <label class="file-label">
+                                <input class="file-input" type="file" name="resume">
+                                <span class="file-cta">
+                                    <span class="file-icon">
+                                        <i class="fas fa-upload"></i>
+                                    </span>
+                                    <span class="file-label">
+                                        Välj en fil…
+                                    </span>
+                                </span>
+                            </label>
+                        </div>
+                        <!-- En ansökningsknapp -->
+                        <a class="button is-fullwidth mt-1">
+                            <span>Ansök</span>
+                        </a>
+                    </article>
+                </div>
+                <div class="tile is-parent">
+                    <article class="tile is-child box">
+                        <h2 class="title">Position</h2>
+                        <h3 class="subtitle">Lorem ipsum dolor sit amet.</h3>
+                        <figure class="image is-fullwidth">
+                            <img src="images/jobb1b.webp" alt="bild på stenar">
+                        </figure>
+                        <div class="content mt-3">
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dicta labore ea eum aspernatur voluptatum quos tempore? Ex quidem corporis et.</p>
+                        </div>
+                        <div class="file is-normal is-boxed has-text-centered is-centered is-fullwidth">
+                            <label class="file-label">
+                                <input class="file-input" type="file" name="resume">
+                                <span class="file-cta">
+                                    <span class="file-icon">
+                                        <i class="fas fa-upload"></i>
+                                    </span>
+                                    <span class="file-label">
+                                        Välj en fil…
+                                    </span>
+                                </span>
+                            </label>
+                        </div>
+                        <a class="button is-fullwidth mt-1">
+                            <span>Ansök</span>
+                        </a>
+                    </article>
+                </div>
+                <div class="tile is-parent">
+                    <article class="tile is-child box">
+                        <h2 class="title">Position</h2>
+                        <h3 class="subtitle">Lorem ipsum dolor sit amet.</h3>
+                        <figure class="image is-fullwidth">
+                            <img src="images/jobb1c.webp" alt="bild på stenar">
+                        </figure>
+                        <div class="content mt-3">
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dicta labore ea eum aspernatur voluptatum quos tempore? Ex quidem corporis et.</p>
+                        </div>
+                        <div class="file is-normal is-boxed has-text-centered is-centered is-fullwidth">
+                            <label class="file-label">
+                                <input class="file-input" type="file" name="resume">
+                                <span class="file-cta">
+                                    <span class="file-icon">
+                                        <i class="fas fa-upload"></i>
+                                    </span>
+                                    <span class="file-label">
+                                        Välj en fil…
+                                    </span>
+                                </span>
+                            </label>
+                        </div>
+                        <a class="button is-fullwidth mt-1">
+                            <span>Ansök</span>
+                        </a>
+                    </article>
+                </div>
+            </div>
+
+            <!-- En till bild, jag har bara använt samma bild igen men man kan lägga in en annan om man vill -->
+            <figure class="image is-fullwidth mt-5">
+                <img src="images/jobb2.webp" alt="bild på stenar">
+            </figure>
+            
+            <!-- Fler av Bulmas tile-element i en lite annan 2d layout -->
+            <div class="tile is-ancestor mt-5">
+                <div class="tile is-parent">
+                    <article class="tile is-child box">
+                        <h2 class="title">Mer text</h2>
+                        <h3 class="subtitle">Lorem ipsum dolor sit amet.</h3>
+                        <figure class="image is-fullwidth">
+                            <img src="images/jobb1a.webp" alt="bild på stenar">
+                        </figure>
+                        <div class="content mt-3">
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis excepturi incidunt cupiditate? Dolorum consequatur sunt accusantium porro obcaecati, reprehenderit nesciunt in, culpa quis maiores illo architecto possimus? In veritatis rem unde quibusdam quod cupiditate tempora deserunt accusamus debitis nemo! Iusto.</p>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor repellat, blanditiis saepe ipsum, voluptas provident modi facere voluptatibus minus dignissimos dolorem consequatur magni asperiores ex iusto, sapiente beatae quo vel natus assumenda! Corporis quisquam delectus ullam, nostrum voluptatem esse odio corrupti doloribus blanditiis voluptas illo iusto praesentium officiis! Ut modi aut, unde quos quidem consequuntur debitis. Inventore, quis quo dolorum veniam at perferendis quasi reiciendis amet fugit numquam beatae, vero ratione consectetur sint id voluptatibus sequi ipsam laudantium officia minima tempore reprehenderit facilis. Molestias ratione doloremque, nostrum sit quod ducimus.</p>
+                        </div>
+                    </article>
+                </div>
+                <div class="tile is-vertical is-8">
+                    <div class="tile">
+                        <div class="tile is-parent">
+                            <article class="tile is-child box">
+                                <h2 class="title">Mer text</h2>
+                                <h3 class="subtitle">Lorem ipsum dolor sit amet.</h3>
+                                <figure class="image is-fullwidth">
+                                    <img src="images/jobb1b.webp" alt="bild på stenar">
+                                </figure>
+                                <div class="content mt-3">
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit molestiae accusantium fugit optio architecto beatae inventore? Doloremque alias maxime nihil ut a eius perferendis est illo, culpa repellendus delectus eveniet placeat mollitia dolor et consequuntur tenetur quos atque quis optio!</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="tile is-parent">
+                            <article class="tile is-child box">
+                                <h2 class="title">Mer text</h2>
+                                <h3 class="subtitle">Lorem ipsum dolor sit amet.</h3>
+                                <figure class="image is-fullwidth">
+                                    <img src="images/jobb1c.webp" alt="bild på stenar">
+                                </figure>
+                                <div class="content mt-3">
+                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio deserunt, eius perspiciatis in, amet vel ducimus odit enim assumenda maxime, quisquam sunt magnam. Amet commodi quod omnis non vero minus.</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <div class="tile is-parent">
+                        <article class="tile is-child box">
+                            <h2 class="title">Mer text</h2>
+                            <h3 class="subtitle">Lorem ipsum dolor sit amet.</h3>
+                            <div class="content">
+                                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nisi, dolores alias. Veritatis dignissimos, blanditiis maxime doloremque eos labore? Debitis nihil, ea sed nesciunt est earum impedit delectus, nulla consequatur vitae quis eveniet cumque doloribus voluptate maxime reprehenderit culpa sint incidunt totam laborum inventore veniam! Explicabo veritatis id molestias voluptate perferendis labore itaque eligendi voluptatum, quo, voluptatem, sint aut eos sit! Maiores optio doloremque quaerat aut sed nesciunt eum illo expedita ab, dignissimos voluptatem facere nisi laboriosam quas iure itaque, reprehenderit placeat provident quae reiciendis labore distinctio pariatur molestias libero. Quo a, quas quis tenetur blanditiis maiores sint temporibus magnam pariatur?</p>
+                                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Doloribus iste earum et tempore temporibus. Dolore esse magni, voluptatem, nesciunt earum nam, culpa similique in dolor sapiente veniam. Nihil, unde sunt!</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="hero is-medium is-link index-hero-subscription">
+            <div class="hero-body has-text-centered">
+                <h2 class="title has-text-dark">
+                    Medium hero
+                </h2>
+                <h3 class="subtitle has-text-dark">
+                    Medium subtitle
+                </h3>
+        
+                <div class="field has-addons has-addons-centered">
+                    <div class="control has-icons-left">
+                        <input class="input is-expanded" type="email" placeholder="Email">
+                        <span class="icon is-left">
+                            <i class="fas fa-envelope"></i>
+                        </span>
+                    </div>
+                    <div class="control">
+                        <a class="button is-outlined">
+                            Prenumerera
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="columns">
+                <div class="column">
+                    <h5 class="title is-5">Title 5</h5>
+                    <ul>
+                        <li><a href="">Lorem, ipsum dolor.</a></li>
+                        <li><a href="">Modi, nihil nobis.</a></li>
+                        <li><a href="">Aliquid, natus voluptas.</a></li>
+                        <li><a href="">Odit, eos dolores.</a></li>
+                        <li><a href="">Odio, delectus dicta.</a></li>
+                    </ul>
+                </div>
+                <div class="column">
+                    <h5 class="title is-5">Title 5</h5>
+                    <ul>
+                        <li>Lorem, ipsum.</li>
+                        <li>Iste, quod?</li>
+                        <li>Cum, inventore?</li>
+                        <li>Enim, eum.</li>
+                        <li>Repellendus, enim!</li>
+                        <li>Illo, accusantium?</li>
+                        <li>Temporibus, vero?</li>
+                    </ul>
+                </div>
+                <div class="column">
+                    <h5 class="title is-5">Title 5</h5>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rerum quas iste velit, in ea veniam
+                        sint. Alias neque consectetur corrupti quo itaque. Sed maiores unde dolor sit, vero error
+                        delectus.</p>
+                </div>
+                <div class="column">
+                    <h5 class="title is-5">Title 5</h5>
+                    <span class="icon">
+                        <i class="fas fa-brands fa-facebook"></i>
+                    </span>
+                    <span class="icon">
+                        <i class="fas fa-brands fa-instagram"></i>
+                    </span>
+                    <span class="icon">
+                        <i class="fas fa-brands fa-twitter"></i>
+                    </span>
+                    <span class="icon">
+                        <i class="fas fa-brands fa-tiktok"></i>
+                    </span>
+                    <span class="icon">
+                        <i class="fas fa-brands fa-youtube"></i>
+                    </span>
+                </div>
+            </div>
+            <div class="content mt-5 has-text-centered">
+                <p>
+                    <strong>Bulma</strong> by <a href="https://jgthms.com">Jeremy Thomas</a>. The source code is
+                    licensed
+                    <a href="http://opensource.org/licenses/mit-license.php">MIT</a>. The website content
+                    is licensed <a href="http://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY NC SA 4.0</a>.
+                </p>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

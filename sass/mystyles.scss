@@ -1,0 +1,78 @@
+@charset "utf-8";
+
+/* hämtar typsnittet Rubik */
+@font-face {
+    font-family: "Rubik";
+    src: url(../fonts/rubik-light.woff) format("woff"),
+        url(../fonts/rubik-light.woff2) format("woff2");
+}
+
+/* Ändrar variablerna för färger, t.ex. $info som används som knapp på index-sidan, med en ny blå färg. */
+$newblue: #3362c9;
+$info: $newblue;
+
+/* sätter den globala variabeln för typsnitt till Rubik. */
+$family-sans-serif: "Rubik", sans-serif;
+
+/* Sätter bakgrundsfärger på body och container-klassen */
+body {
+    background-image: linear-gradient(to bottom right, #dfdfdf, #d1e5f3);
+    background-attachment: fixed;
+}
+
+.container {
+    background-color: #ffffff;
+}
+
+/* För att bilderna ska "matcha" Bulma's annars rundade hörn på alla element så satte jag en border-radius på bilderna */
+img {
+    border-radius: 6px;
+}
+
+/* Alla hero-sektioner ska ha "cover" och "center" på bakgrundsbilderna */
+.hero {
+    background-size: cover;
+    background-position: center;
+}
+
+/* Herobilder för alla undersidor: */
+.herobild-index {
+    background-image: url("../images/herobild1.webp");
+}
+
+.herobild-jobb {
+    background-image: url("../images/herobild-jobb.webp");
+}
+
+.herobild-info {
+    background-image: url("../images/herobild-info.webp");
+}
+
+.herobild-produkter {
+    background-image: url("../images/herobild-produkter.webp");
+}
+
+.herobild-kontakt {
+    background-image: url("../images/herobild-kontakt.webp");
+}
+
+.index-infohero {
+    background-image: url("../images/banner.webp");
+}
+
+.index-hero-subscription {
+    background-image: linear-gradient(to bottom, transparent, rgb(250, 250, 250)), url("../images/herobild2.webp");
+}
+
+
+// Importerar de sass-filer från Bulma som man behöver
+@import "../node_modules/bulma/sass/utilities/_all.sass";
+@import "../node_modules/bulma/sass/base/_all.sass";
+@import "../node_modules/bulma/sass/elements/button.sass";
+@import "../node_modules/bulma/sass/elements/container.sass";
+@import "../node_modules/bulma/sass/elements/title.sass";
+@import "../node_modules/bulma/sass/form/_all.sass";
+@import "../node_modules/bulma/sass/components/navbar.sass";
+@import "../node_modules/bulma/sass/layout/hero.sass";
+@import "../node_modules/bulma/sass/layout/section.sass";
+@import "../node_modules/bulma/bulma";
